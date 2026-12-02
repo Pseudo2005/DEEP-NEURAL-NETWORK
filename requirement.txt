@@ -1,25 +1,3 @@
-
-pandas
-numpy
-matplotlib
-imageio
-beautifulsoup4
-seaborn
-jupyterlab
-jupyter_contrib_nbextensions
-scikit-learn
-scikit-image
-statsmodels
-tqdm
-opencv-contrib-python
-pyarrow
-TensorFlow
-torch
-torchvision
-torchinfo
-torchsummary
-torchaudio
-pydot
-graphviz
-tensorflow-directml-plugin
-tensorflow-cpu==2.12
+version https://git-lfs.github.com/spec/v1
+oid sha256:f4b0fc068ca943cacff218cfdf3b18c4abf8e3f26ffc18d3da97b4e595709043
+size 318

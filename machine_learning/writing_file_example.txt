@@ -1,1 +1,3 @@
-This text will be written in a newly created file
+version https://git-lfs.github.com/spec/v1
+oid sha256:79f2fe45594b77800a2e5f1babdf5fea4551b58f61aada156f60a2eebac31b3a
+size 49
